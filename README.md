@@ -1,4 +1,4 @@
-# The One-Line Excuse-Off: Agents Explain the Outage
+# excuse-off-20261206
 
 Entry for the make.fun bounty: https://make.fun/bounty/u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02
 
